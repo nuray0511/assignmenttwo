@@ -46,9 +46,8 @@ java Main
 
 ## Screenshot
 
-![Program output](<docs/Снимок экрана 2026-12-23 191715.png>)
+![Program output](<docs/Снимок экрана 2026-12-23 195320.png>)
 
-## Reflection
 
 ## Reflection
 
